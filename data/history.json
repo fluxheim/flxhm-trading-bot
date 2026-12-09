@@ -3700,6 +3700,43 @@
       ],
       "portfolio_value": 99984.57,
       "cash": 99615.35
+    },
+    {
+      "timestamp": "2026-12-09T05:30:22.319380",
+      "symbols": [
+        {
+          "symbol": "AAPL",
+          "date": "2026-06-30T04:00:00+00:00",
+          "close": 289.24,
+          "short_ma": 295.79,
+          "long_ma": 292.19,
+          "signal": "hold",
+          "holding": false,
+          "action_taken": null
+        },
+        {
+          "symbol": "TSLA",
+          "date": "2026-06-30T04:00:00+00:00",
+          "close": 420.37,
+          "short_ma": 400.54,
+          "long_ma": 405.57,
+          "signal": "hold",
+          "holding": true,
+          "action_taken": null
+        },
+        {
+          "symbol": "SPY",
+          "date": "2026-06-30T04:00:00+00:00",
+          "close": 746.65,
+          "short_ma": 742.19,
+          "long_ma": 735.83,
+          "signal": "hold",
+          "holding": false,
+          "action_taken": null
+        }
+      ],
+      "portfolio_value": 99973.7,
+      "cash": 99615.35
     }
   ]
 }
